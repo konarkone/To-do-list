@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body {
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+.container {
+  background: white;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border-radius: 1rem;
+  width: clamp(300px, 90vw, 500px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.title {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  margin-bottom: 1rem;
+}
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+}
+input {
+  flex: 1;
+  padding: clamp(0.5rem, 2vw, 0.8rem);
+  font-size: clamp(1rem, 2vw, 1.1rem);
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+}
+button {
+  padding: clamp(0.5rem, 2vw, 0.8rem) clamp(1rem, 3vw, 1.2rem);
+  border: none;
+  border-radius: 0.5rem;
+  background: #43e97b;
+  cursor: pointer;
+  color: white;
+}
+ul {
+  margin-top: 1rem;
+  list-style: none;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem;
+  margin-top: 0.5rem;
+  background: #f4f4f4;
+  border-radius: 0.5rem;
+}
+.delete-btn {
+  background: #ff6b6b;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  color: white;
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
